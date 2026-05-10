@@ -1,0 +1,47 @@
+{
+    "project_info": {
+        "project_number": "69820402658",
+        "project_id": "task-manager-1f9b7",
+        "storage_bucket": "task-manager-1f9b7.firebasestorage.app"
+    },
+    "client": [
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:69820402658:android:a05253981bac76341b47bb",
+                "android_client_info": {
+                    "package_name": "com.example.task_manager"
+                }
+            },
+            "oauth_client": [
+                {
+                    "client_id": "69820402658-ukpmv8uuksakdc44oq2anjookh5jdslo.apps.googleusercontent.com",
+                    "client_type": 1,
+                    "android_info": {
+                        "package_name": "com.example.task_manager",
+                        "certificate_hash": "2510ab88e94c644d140822a7975c8b62d0f81479"
+                    }
+                },
+                {
+                    "client_id": "69820402658-ioanv495bh4lsnpmk0cn4oiqdm0sm9bl.apps.googleusercontent.com",
+                    "client_type": 3
+                }
+            ],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyBeylCUsB_VCAlDLpbmvI0wG9_3KxJjyDI"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": [
+                        {
+                            "client_id": "69820402658-ioanv495bh4lsnpmk0cn4oiqdm0sm9bl.apps.googleusercontent.com",
+                            "client_type": 3
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "configuration_version": "1"
+}
